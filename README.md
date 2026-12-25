@@ -144,7 +144,7 @@ Pick one up and the running system shows what replaces it. Here, a slip of paper
 
 <div align="center">
 <a href="https://office212.github.io/shul-system-demo/#/drawer">
-<img src=".github/readme/drawer.gif" width="92%" alt="A recording of the gabbai's drawer: the drawer opens, the slip with the new Mincha time is picked up, and the system moves Mincha by five minutes while the shul screen beside it follows">
+<img src=".github/readme/demo-drawer.gif" width="92%" alt="A recording of the gabbai's drawer: the drawer opens, the slip with the new Mincha time is picked up, and the system moves Mincha by five minutes while the shul screen beside it follows">
 </a>
 </div>
 
