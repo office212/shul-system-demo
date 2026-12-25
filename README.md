@@ -16,7 +16,7 @@ the Shabbat bulletin, donations, nedarim and every member's account.<br>
 </p>
 
 <p>
-<a href="https://office212.github.io/shul-system-demo/"><img src="https://img.shields.io/badge/%E2%96%B6%20%20Open%20the%20live%20demo-f2bc3d?style=for-the-badge" height="44" alt="Open the live demo"></a>
+<a href="https://office212.github.io/shul-system-demo/"><img src="https://img.shields.io/badge/%E2%96%B6%20%20Open%20the%20live%20demo-f2bc3d?style=for-the-badge" width="300" alt="Open the live demo"></a>
 </p>
 
 <p>
@@ -431,7 +431,7 @@ audio/                     drawer-open.mp3, drawer-close.mp3 (Pixabay Content Li
 
 <h3>Your whole shul, in one system</h3>
 
-<a href="https://office212.github.io/shul-system-demo/"><img src="https://img.shields.io/badge/%E2%96%B6%20%20Open%20the%20live%20demo-f2bc3d?style=for-the-badge" height="44" alt="Open the live demo"></a>
+<a href="https://office212.github.io/shul-system-demo/"><img src="https://img.shields.io/badge/%E2%96%B6%20%20Open%20the%20live%20demo-f2bc3d?style=for-the-badge" width="300" alt="Open the live demo"></a>
 
 <sub><b>Shul System</b> · Software for running a shul · מערכת לניהול בית הכנסת<br>
 A demo with fictional data. No real payments, emails or notifications.</sub>
